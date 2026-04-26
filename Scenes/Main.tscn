@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bvx3a1xv6yog1"]
+
+[ext_resource type="Script" uid="uid://dn0d2p3k1e6dn" path="res://Scripts/Main.gd" id="1_r150o"]
+
+[node name="Main" type="Node" unique_id=693488720]
+script = ExtResource("1_r150o")
+
+[node name="UI" type="Control" parent="." unique_id=118892353]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Terminal" type="RichTextLabel" parent="UI" unique_id=291726561]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+bbcode_enabled = true
+fit_content = true
+scroll_following = true
