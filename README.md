@@ -4,6 +4,10 @@
 
 A proof of concept barebones TTS bot made with Godot 4.
 
+# Usage
+- A bot assistant that isn't LLM, i.e. just like in good old days.
+- Can process URLs, basic questions, file management, calendar, date and time, and more.
+
 # Process
 1. Define `nouns`, `pronouns`, `greetings`, `questions`, etc. in `db` `Dictionary`.
 2. Scan for available TTS in system.
@@ -24,4 +28,17 @@ A proof of concept barebones TTS bot made with Godot 4.
 - [ ] Improve definitions
 
 # Motivation
-Create a *navi* that is inspired from Mega Man Battle Network and Mega Man Star Force, VTubers, VRoid, Angelic Layer, Medarot, and more!
+- Create a *navi* that is inspired from Mega Man Battle Network and Mega Man Star Force, VTubers, VRoid, Angelic Layer, Medarot, and more!
+    - The virtual navi, specifically its animated sprite, can navigate across the screen, be idle, and perform other actions.
+    - Preferably speaks when is 'on top' of the screen and is either idle or entered focus.
+        - `_notification()` `Timer.timeout()` etc. to handle idle and focus events
+- A *'toy terminal'* to perform or test basic commands on.
+
+# Credits
+- Uses Noto Sans Mono font: https://fonts.google.com/noto/specimen/Noto+Sans+Mono
+- CRT shader by [banwarfarms](https://godotshaders.com/author/banwarfarms/): https://godotshaders.com/shader/test-crt-vcr/
+
+# License
+- This project and its contents are under [MIT license](LICENSE.md) unless stated otherwise.
+- Noto Sans Mono font is under [Open Font License](Resources/Fonts/Noto_Sans_Mono/OFL.txt)
+- CRT shader by banwarfarms is under [CC0 license](https://creativecommons.org/publicdomain/zero/1.0/)
