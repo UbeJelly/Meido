@@ -8,6 +8,13 @@ A proof of concept barebones TTS bot made with Godot 4.
 - A bot assistant that isn't LLM, i.e. just like in good old days.
 - Can process URLs, basic questions, file management, calendar, date and time, and more.
 
+# Commands
+All commands start with `:`
+- `turn <bool> <what>` - accepts `on` or `off` as first arg, and toggles 2nd arg
+    - Example: `:turn on crt` - makes CRT filter visible
+- `search <url>` - searches url with or without the protocol `https://` or `http://`
+    - Example: `:search github.com` - opens the browser and searches the url
+
 # Process
 1. Define `nouns`, `pronouns`, `greetings`, `questions`, etc. in `db` `Dictionary`.
 2. Scan for available TTS in system.

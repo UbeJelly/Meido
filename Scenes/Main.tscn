@@ -6,15 +6,15 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rgh2o"]
 shader = ExtResource("2_kln2b")
-shader_parameter/brightness = 2.0
-shader_parameter/contrast = 1.050000049875
+shader_parameter/brightness = 0.8330000395675
+shader_parameter/contrast = 2.0
 shader_parameter/saturation = 2.0
-shader_parameter/gamma = 2.00000008848023
-shader_parameter/curvature = 0.070000003325
-shader_parameter/corner_soften = 0.06
-shader_parameter/vignette = 0.38
-shader_parameter/scanline_strength = 0.3710000176225
-shader_parameter/scanline_density = 0.654000007315
+shader_parameter/gamma = 1.39300005964773
+shader_parameter/curvature = 0.0
+shader_parameter/corner_soften = 0.0
+shader_parameter/vignette = 0.1990000094525
+shader_parameter/scanline_strength = 0.206000009785
+shader_parameter/scanline_density = 0.6270000060325001
 shader_parameter/interlace_strength = 0.2000000095
 shader_parameter/mask_strength = 0.22
 shader_parameter/mask_scale = 1.0
@@ -30,18 +30,20 @@ shader_parameter/glow_strength = 0.25
 shader_parameter/glow_threshold = 0.65
 
 [sub_resource type="Theme" id="Theme_r150o"]
-LineEdit/colors/caret_color = Color(0.24313726, 0.7058824, 0, 1)
-LineEdit/colors/font_color = Color(0.24313726, 0.7058824, 0, 1)
+LineEdit/colors/caret_color = Color(1, 1, 1, 1)
+LineEdit/colors/font_color = Color(1, 1, 1, 1)
 LineEdit/constants/caret_width = 2
-RichTextLabel/colors/default_color = Color(0.24313726, 0.7058824, 0, 1)
+RichTextLabel/colors/default_color = Color(0.14901961, 0.5803922, 1, 1)
 RichTextLabel/fonts/normal_font = ExtResource("2_idj7w")
 
 [node name="Main" type="Node" unique_id=693488720]
 script = ExtResource("1_r150o")
 
-[node name="Canvas" type="CanvasLayer" parent="." unique_id=1954718073]
+[node name="CRT" type="CanvasLayer" parent="." unique_id=1954718073]
+unique_name_in_owner = true
+visible = false
 
-[node name="Filter" type="ColorRect" parent="Canvas" unique_id=394710443]
+[node name="Filter" type="ColorRect" parent="CRT" unique_id=394710443]
 material = SubResource("ShaderMaterial_rgh2o")
 anchors_preset = 15
 anchor_right = 1.0
@@ -98,5 +100,6 @@ wait_time = 0.5
 one_shot = true
 autostart = true
 
+[connection signal="text_changed" from="UI/Margin/VBox/CommandLine" to="." method="_on_CommandLine_text_changed"]
 [connection signal="text_submitted" from="UI/Margin/VBox/CommandLine" to="." method="_on_CommandLine_text_submitted"]
 [connection signal="timeout" from="TextCursorTimer" to="." method="_on_TextCursorTimer_timeout"]

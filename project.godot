@@ -23,11 +23,10 @@ general/text_to_speech=true
 
 [display]
 
-window/size/viewport_width=640
-window/size/viewport_height=480
+window/size/viewport_width=320
+window/size/viewport_height=240
 window/size/always_on_top=true
 window/subwindows/embed_subwindows=false
-window/stretch/scale=2.0
 
 [physics]
 
@@ -36,4 +35,4 @@ window/stretch/scale=2.0
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+environment/defaults/default_clear_color=Color(0.9384497, 0.9384497, 0.9384497, 1)
